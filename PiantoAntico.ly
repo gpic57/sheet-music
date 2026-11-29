@@ -102,10 +102,11 @@
   \break
   %rigo 2.5a
   \stemDown bes,8[ bes]~ _\><des bes>8\!) f8 d d_~ \tupletUp \tuplet 3/2{d[ e f]}
-  bes,8 bes4~ <d bes>8 e8[ e] f g|
+  bes,8 bes4~ <d bes>8 e8[^( e] f g|
   \break
   %rigo 2.6a
-
+  \stemUp a2 \stemDown bes8) ees\noBeam f8.\noBeam g16|
+  \stemUp <a e! a,>2 | 
   }
   \\
   {
@@ -118,7 +119,8 @@
   g2 <bes bes,!>)|
   \break
   %rigo 2.6b
-
+  \stemDown ees,8[ e ]f g g8_~ g bes8._~ bes16|
+   \stemDown d,4 cis? _\markup{\italic "rall:"}<a' f d a>8^-^([_\markup{\italic "a tempo"} <d, f, d>] <e g, e> <f a, f>
   }
   >>
     } %Chiude relative Up
@@ -160,6 +162,10 @@
   <g d,>2 ges4._\< fis8\!|
    \break
   %rigo down 2.7a
+  a8 gis \tuplet 3/2{ g f e}_\< \tuplet 3/2{ees g bes} ees8 d\!|
+  <e g,>2 d8[ a] g f|
+  \break
+  %rigo down 3.8
   }
   \\
   {
@@ -177,10 +183,14 @@
   s4 f'4^~ _\sfz <f a,>_~ a,4_~|
   \break
   %rigo down 2.6b
-  a4 a2 a4~|
+  \stemUp a4 a2 a4~|
   a4 a4 g2|
    \break
   %rigo down 2.7b
+  \stemDown <cis? g>2 g4 g'|
+  d'4_\f _\> cis? \!f,_\< e8 d\!|
+  \break
+  %rigo down 3.8 
   }
   >>
       } %Chiude relative low
