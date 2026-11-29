@@ -45,7 +45,7 @@
     \break
     %rigo canto 2.6
     a4 a8\noBeam g16_( a) bes8 bes\noBeam \tuplet 3/2{e8 e8.\noBeam e16}
-  d4^\( cis?4) \breathe d8 d16\noBeam d16 \tuplet 3/2{d4 a8}
+  d4^\( cis?4\) \breathe d8 d16\noBeam d16 \tuplet 3/2{d4 a8}
   }%Chiude relative Canto
   \addlyrics {
   _ L'albero a cui ten-
@@ -105,6 +105,7 @@
   bes,8 bes4~ <d bes>8 e8[ e] f g|
   \break
   %rigo 2.6a
+
   }
   \\
   {
@@ -115,6 +116,9 @@
   %rigo 2.5b
   \stemUp g2 <a a,>^(|
   g2 <bes bes,!>)|
+  \break
+  %rigo 2.6b
+
   }
   >>
     } %Chiude relative Up
@@ -168,10 +172,10 @@
   g4. fis8 e4 fis8 g|
   \break
   %rigo down 2.5b
-  fis4
   a1|
   d,2 s2|
-  f'4~ _\sfz <f a,> a,4^~|
+  s4 f'4^~ _\sfz <f a,>_~ a,4_~|
+  \break
   %rigo down 2.6b
   a4 a2 a4~|
   a4 a4 g2|
