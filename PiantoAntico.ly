@@ -46,6 +46,7 @@
     %rigo canto 2.6
     a4 a8\noBeam g16_( a) bes8 bes\noBeam \tuplet 3/2{e8 e8.\noBeam e16}
   d4^\( cis?4\) \breathe d8 d16\noBeam d16 \tuplet 3/2{d4 a8}
+  \break%rigo canto 3.7
   }%Chiude relative Canto
   \addlyrics {
   _ L'albero a cui ten-
@@ -145,52 +146,52 @@
   }
   >>
   <<{
-  %rigo down 2.4a
+  %rigo down 1.3a
   fis'2 d4 b'|
   fis4 e b' dis,8 e~|
   e8[ e] cis4 \breathe e2|
   e2 d|
   d2 e4. d8|
   \break
-  %rigo down 2.5a
+  %rigo down 2.4a
   d4 e fis g|
   a,2 a4 d|
   s2<f d,>2
   \break
-  %rigo down 2.6a
+  %rigo down 2.5a
   <g d,>2 <d d,>|
   <g d,>2 ges4._\< fis8\!|
    \break
-  %rigo down 2.7a
+  %rigo down 2.6a
   a8 gis \tuplet 3/2{ g f e}_\< \tuplet 3/2{ees g bes} ees8 d\!|
   <e g,>2 d8[ a] g f|
   \break
-  %rigo down 3.8
+  %rigo down 3.7
   }
   \\
   {
-  %rigo down 2.4b
+  %rigo down 1.2b
   d8 cis c4 b2|
   a2 g|
-  %rigo down 2.5b
+  %rigo down 1.3b
   fis2 e4 fis8 g|
   a2 d,4 e8 fis|
   g4. fis8 e4 fis8 g|
   \break
-  %rigo down 2.5b
+  %rigo down 2.4b
   a1|
   d,2 s2|
   s4 f'4^~ _\sfz <f a,>_~ a,4_~|
   \break
-  %rigo down 2.6b
+  %rigo down 2.5b
   \stemUp a4 a2 a4~|
   a4 a4 g2|
    \break
-  %rigo down 2.7b
+  %rigo down 2.6b
   \stemDown <cis? g>2 g4 g'|
   d'4_\f _\> cis? \!f,_\< e8 d\!|
   \break
-  %rigo down 3.8 
+  %rigo down 3.7 
   }
   >>
       } %Chiude relative low
