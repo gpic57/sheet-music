@@ -50,7 +50,11 @@
   %rigo canto 3.7
   a4 a c8 c16 c16 \tuplet 3/2{c4 f,8}|
   f4 \tuplet 3/2{e8 r e} d8\noBeam d \noBeam e\noBeam f!|
-
+  \break
+  %rigo canto 3.8
+  f4 e \tuplet 3/2{d8 d\noBeam d} d_-\noBeam cis?_-|  
+  d4_~ d8 r r4 r8 d8|
+  d4. d8 \tuplet 3/2{d4 e a}
   }%Chiude relative Canto
   \addlyrics {
   _ L'albero a cui ten-
@@ -59,8 +63,9 @@
   -sto -- ra di lu -- ce e di ca -- lor..... Tu fior de la mia
   pian -- ta per -- cos -- sa i -- na -- ri -- di -- ta, tu de l'i -- nu -- til
   vi -- ta es -- tre -- mo ul -- ti -- mo fior...... _ sei ne la ter -- ra
-  fred -- da sei ne la ter -- ra ne -- gra; nè il sol più ti ral -
-  le -- gra nè ti ri -- sve -- glia a -- mor.......
+  fred -- da sei ne la ter -- ra ne -- gra; nè_il sol più ti ral-
+  le -- gra nè ti ri -- sve -- glia_a -- mor....... tu es -- tre -- mo,u -- ni co
+  fior........
    }%Chiude lyrics
    
  \new PianoStaff  
@@ -119,7 +124,11 @@
   <f d>4^- <e d>) d4^( e8^\< f! \!|
   \break
   %rigo up 3.8a
-
+  f4^> e) d8^-^( d4^- cis?8^-|
+  d2 d)|
+  d2. e4^-|
+  \break
+  %rigo up 3.9a
   }
   \\
   {
@@ -136,11 +145,15 @@
    \stemDown d,4 cis? _\markup{\italic "rall:"}<a'' f d a>8^-^([_\markup{\italic "a tempo"} <d, f, d>] <e g, e> <f a, f>
   \break
   %rigo 3.7b
-  a4 g) c,,4. d8|
+  a4 g) c,4. d8|
   s4 gis,4 a! bes|
   \break
   %rigo up 3.8b
-
+  <bes, a>4^~ <bes gis> f4 <g d>|
+  <c a fis>8 <c a fis>4 <c a fis>8<c a fis>8<c a fis>4 <bes f>8|
+  <bes g>4 <bes g>2 <bes g>4|
+  \break
+  %rigo up 3.9b
   }
   >>
     } %Chiude relative Up
@@ -218,7 +231,10 @@
   >>
   \break
   %rigo down 3.8
-  
+  \tupletDown \tuplet 3/2{d8 dis e_~} \tupletDown \tuplet 3/2{e8 gis a} bes4 _\< \tupletUp \tuplet 3/2{a8_- gis_- a_-}\!|
+  <a d>2_\sfz  <g d g,> _\> _\sfz _\>|
+  <d g>2. _\< _\markup{\dynamic p \italic "rall."} s4\!|
+
       } %Chiude relative low
              
 }%Chiude Staff low
