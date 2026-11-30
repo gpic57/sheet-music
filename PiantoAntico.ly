@@ -106,13 +106,20 @@
   <fis d>4^( <a fis>4. <cis a>4 <d bes>8|
   a2 \breathe <a a,>2)^(|
   \break
-  %rigo 2.5a
+  %rigo up 2.5a
   \stemDown bes,8[ bes]~ _\><des bes>8\!) f8 d d_~ \tupletUp \tuplet 3/2{d[ e f]}
   bes,8 bes4~ <d bes>8 e8[^( e] f g|
   \break
-  %rigo 2.6a
+  %rigo up 2.6a
   \stemUp a2 \stemDown bes8) ees\noBeam f8.\noBeam g16|
-  \stemUp <a e! a,>2 | 
+  \stemUp <a e! a,>2 s2|
+  \break
+  %rigo up 3.7a
+  <a! c,>2 <c, a>8^-[^( d,]^\< e f\!|
+  <f d>4^- <e d>) d4^( e8^\< f! \!|
+  \break
+  %rigo up 3.8a
+
   }
   \\
   {
@@ -126,7 +133,14 @@
   \break
   %rigo 2.6b
   \stemDown ees,8[ e ]f g g8_~ g bes8._~ bes16|
-   \stemDown d,4 cis? _\markup{\italic "rall:"}<a' f d a>8^-^([_\markup{\italic "a tempo"} <d, f, d>] <e g, e> <f a, f>
+   \stemDown d,4 cis? _\markup{\italic "rall:"}<a'' f d a>8^-^([_\markup{\italic "a tempo"} <d, f, d>] <e g, e> <f a, f>
+  \break
+  %rigo 3.7b
+  a4 g) c,,4. d8|
+  s4 gis,4 a! bes|
+  \break
+  %rigo up 3.8b
+
   }
   >>
     } %Chiude relative Up
@@ -171,8 +185,9 @@
   a8 gis \tuplet 3/2{ g f e}_\< \tuplet 3/2{ees g bes} ees8 d\!|
   <e g,>2 d8[ a] g f|
   \break
-  %rigo down 3.7
-  }
+  %rigo down 3.7a
+  <c' e,>8 <d f,>4 <e g,>8 \! \stemUp a,2\glissando \change Staff ="up" \stemDown a4 \change Staff ="down"
+  s2.}
   \\
   {
   %rigo down 1.2b
@@ -193,12 +208,17 @@
   a4 a4 g2|
    \break
   %rigo down 2.6b
-  \stemDown <cis? g>2 g4 g'|
+  \stemDown <cis,? g>2 g4 g'|
   d'4_\f _\> cis? \!f,_\< e8 d\!|
   \break
-  %rigo down 3.7 
+  %rigo down 3.7b
+  \stemDown <bes' c,>2 _\sfz _\> f4\! \tuplet 3/2{e8 d c}|
+  \stemUp b8^\< _(c,16 b e f \!gis a bes8) a \tuplet 3/2{ g! f! e}|
   }
   >>
+  \break
+  %rigo down 3.8
+  
       } %Chiude relative low
              
 }%Chiude Staff low
