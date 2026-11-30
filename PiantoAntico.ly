@@ -46,7 +46,11 @@
     %rigo canto 2.6
     a4 a8\noBeam g16_( a) bes8 bes\noBeam \tuplet 3/2{e8 e8.\noBeam e16}
   d4^\( cis?4\) \breathe d8 d16\noBeam d16 \tuplet 3/2{d4 a8}
-  \break%rigo canto 3.7
+  \break
+  %rigo canto 3.7
+  a4 a c8 c16 c16 \tuplet 3/2{c4 f,8}|
+  f4 \tuplet 3/2{e8 r e} d8\noBeam d \noBeam e\noBeam f!|
+
   }%Chiude relative Canto
   \addlyrics {
   _ L'albero a cui ten-
@@ -55,7 +59,8 @@
   -sto -- ra di lu -- ce e di ca -- lor..... Tu fior de la mia
   pian -- ta per -- cos -- sa i -- na -- ri -- di -- ta, tu de l'i -- nu -- til
   vi -- ta es -- tre -- mo ul -- ti -- mo fior...... _ sei ne la ter -- ra
-
+  fred -- da sei ne la ter -- ra ne -- gra; nè il sol più ti ral -
+  le -- gra nè ti ri -- sve -- glia a -- mor.......
    }%Chiude lyrics
    
  \new PianoStaff  
