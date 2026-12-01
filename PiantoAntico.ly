@@ -54,7 +54,11 @@
   %rigo canto 3.8
   f4 e \tuplet 3/2{d8 d\noBeam d} d_-\noBeam cis?_-|  
   d4_~ d8 r r4 r8 d8|
-  d4. d8 \tuplet 3/2{d4 e a}
+  d4. d8 \tuplet 3/2{d4 e a}|
+  \break
+  %rigo canto 3.9
+  a2_~ a4 r|
+  R1*4/4*3 \bar "|."
   }%Chiude relative Canto
   \addlyrics {
   _ L'albero a cui ten-
@@ -126,9 +130,27 @@
   %rigo up 3.8a
   f4^> e) d8^-^( d4^- cis?8^-|
   d2 d)|
-  d2. e4^-|
+  d2.^( e4^-|
   \break
   %rigo up 3.9a
+  <<{a2^_ a4.) d8^(|
+  d2.^- g,8.^- e'16|
+  a1^~^-)|
+  a2^~ a4
+  }
+  \\
+  {e,2 d4. \stemUp d8
+  s1|
+  \stemDown e'2 d^~|
+  d2^~d4
+  }
+  \\
+  {\stemDown a4 a2.|
+  d4 e2.|
+  a,4 a2 a4_~|
+  a2_~ a4}
+  >>
+  a4\rest
   }
   \\
   {
@@ -149,7 +171,7 @@
   s4 gis,4 a! bes|
   \break
   %rigo up 3.8b
-  <bes, a>4^~ <bes gis> f4 <g d>|
+  <bes a>4^~ <bes gis> f4 <g d>|
   <c a fis>8 <c a fis>4 <c a fis>8<c a fis>8<c a fis>4 <bes f>8|
   <bes g>4 <bes g>2 <bes g>4|
   \break
@@ -234,7 +256,27 @@
   \tupletDown \tuplet 3/2{d8 dis e_~} \tupletDown \tuplet 3/2{e8 gis a} bes4 _\< \tupletUp \tuplet 3/2{a8_- gis_- a_-}\!|
   <a d>2_\sfz  <g d g,> _\> _\sfz _\>|
   <d g>2. _\< _\markup{\dynamic p \italic "rall."} s4\!|
-
+  \break
+  %rigo down 3.9
+  <<{d'2~d8[ d^- ]cis[^- b^-]|
+  b'2 b|
+  fis'4_\> fis2 ^\markup{\italic "rall."} fis4^~\!|
+  fis2^~fis4
+  }
+  \\
+  {a,,1|
+  d1|
+  a'1_~
+  a2^~a4|
+  }
+  \\
+  {d1_\sfz \p|
+  g,,1|
+  d'1_~|
+  \stemDown d2 ^~d4}
+  >>
+  r4
+  \bar "|."
       } %Chiude relative low
              
 }%Chiude Staff low
