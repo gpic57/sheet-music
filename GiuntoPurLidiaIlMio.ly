@@ -39,11 +39,13 @@
       \break
       e4 \rest g e f \stemDown g e f2 e r2 d4 d
       \break
-      
+      bes4 g2 \stemUp f4 e2 e r2 a1 g e d2. d4 a,2 \stemDown a2 g\breve \stemUp a,2 \stemDown a2
+      \break
 
     }
     \addlyrics {
-      iunto è pur Lidia il mi o
+      iun -- to è pur Lidia il mi o
+      Non sò se deg gia di re ò par-
     }
   }
   \layout {
