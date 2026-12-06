@@ -41,11 +41,27 @@
       \break
       bes4 g2 \stemUp f4 e2 e r2 a1 g e d2. d4 a,2 \stemDown a2 g\breve \stemUp a,2 \stemDown a2
       \break
-
+      \stemUp e2 \stemDown e'2 g\breve e2 r2 r r4 \stemUp d e4. d8 c4 a, bes,2 a, r4 d4
+      \break
+      % Sostituisce la testa della nota sul terzo rigo (f, in chiave petrucci-f3) con il glifo
+      \once \override NoteHead.stencil = #ly:text-interface::print
+      \once \override NoteHead.text = \markup {
+        \combine
+        \path #0.22 #'((moveto -0.65 -0.75) (lineto 0.65 0.75)
+                       (moveto -0.65 0.75) (lineto 0.65 -0.75)
+                       (moveto 0.0 -0.85) (lineto 0.0 0.85)
+                       (moveto -0.85 0.0) (lineto 0.85 0.0))
+        \with-color #white
+        \draw-circle #0.18 #0 ##t
+      }
+      f1 f4
     }
     \addlyrics {
       iun -- to è pur Lidia il mi o
       Non sò se deg gia di re ò par-
+      ti -- re ò_mo -- ri -- re Las -- so ij _ di -- rò ben i o di-
+      rò ben i o che mor -- te_è la par -- ti -- ta Poi-
+
     }
   }
   \layout {
