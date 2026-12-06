@@ -5,7 +5,8 @@
   composer = "Giovan Domenico Montella"
 }
 
-\score {\new MensuralStaff \with {
+\score {
+\new MensuralStaff \with {
     midiInstrument = "bassoon" % Imposta il suono del coro
   } {
     \new MensuralVoice {
