@@ -60,7 +60,7 @@
       ti -- re ò_mo -- ri -- re Las -- so ij _ di -- rò ben i o di-
       rò ben i o che mor -- te_è la par -- ti -- ta Poi-
       che'n la -- scian -- do te la -- scio la vi -- ta _ Poi -- chén la -- scian_do
-      te la -- scio la vi--ta la -- scio la vi -- ta
+      te la -- scio la vi -- ta la -- scio la vita
     }
   }
   \layout {
