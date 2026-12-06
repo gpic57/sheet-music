@@ -15,11 +15,7 @@
       \override NoteHead.style = #'petrucci
       \override Rest.style = #'mensural
       \time 2/2
-       % Pausa di minima (trattino verticale poggiato sulla terza linea)
-      r2
-      
-      % Minima bianca su Do3 (terzo spazio, gambo in giù)
-      g2
+      r2 g2
       
       % Semiminima nera su Sol2 (secondo spazio, gambo in su)
       d4
@@ -54,14 +50,17 @@
         \with-color #white
         \draw-circle #0.18 #0 ##t
       }
-      f1 f4
+      f1 f4 f \stemDown g g \stemUp f2 e4 e8 e f2 e r2 r4 f \stemDowna4 a bes4 bes
+      \break
+      a1 r2 c4 c8 c8 d2 c2 r c4 c8 c d\breve \stemUp g,\breve \bar "||"
     }
     \addlyrics {
       iun -- to è pur Lidia il mi o
       Non sò se deg gia di re ò par-
       ti -- re ò_mo -- ri -- re Las -- so ij _ di -- rò ben i o di-
       rò ben i o che mor -- te_è la par -- ti -- ta Poi-
-
+      che'n la -- scian -- do te la -- scio la vi -- ta _ Poi -- chén la -- scian_do
+      te la -- scio la vi--ta la -- scio la vi -- ta
     }
   }
   \layout {
