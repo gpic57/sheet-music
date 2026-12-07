@@ -53,7 +53,9 @@
       }
       f1 f4 f \stemDown g g \stemUp f2 e4 e8 e f2 e r2 r4 f \stemDowna4 a bes4 bes
       \break
-      a1 r2 c4 c8 c8 d2 c2 r c4 c8 c d\breve \stemUp g,\breve \bar "||"
+      a1 r2 c4 c8 c8 d2 c2 r c4 c8 c d\breve \stemUp
+    \once \override Stem.length = #7.5
+    g,\longa \bar "||"
     }
     \addlyrics {
       iun -- to è pur Lidia il mi o
