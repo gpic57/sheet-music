@@ -4,7 +4,7 @@
   title = "Chiome erranti"
   composer = "Giovan Domenico Montella"
 }
-#(set-global-staff-size 40)
+%#(set-global-staff-size 40)
 \score {
 \new MensuralStaff \with {
     midiInstrument = "bassoon" % Imposta il suono del coro
@@ -17,7 +17,13 @@
   \break
     bes,4  f2 bes4 a2 a4 d4 g4. g8 \stemUp f4 bes,4
   \break
+  c2 f2. a1 \stemDown g2 \stemUp d4  \stemDown a2 d'4 c'2 c'4 \stemUp f4 \stemDown bes4. bes8 a4 \stemUp d4 f2 \stemDown bes4
+  \break
+  g4
 
+
+
+%\stemDown g4 c'4. c8 bes4
     }
     \addlyrics {
     _ Chiom'erran -- ti _ O chio -- me ij
