@@ -45,7 +45,11 @@ bes1 \stemUp ees2 f2. bes,4 \stemUp c2 f1 f2 c'1 f2 \stemDown g2. \stemUp c4 d2
 \override MensuralStaff.TimeSignature.style = #'mensural
 \once \override MensuralStaff.TimeSignature.stencil = #ly:time-signature::print
 \time 4/4
-\stemDown g2 g4 g
+\stemDown g2 g4 g bes2 r4 \stemUp c4 f2. f8 g4 ees4 f2 c r4 \stemDown bes2 bes4
+\break
+ees2. \stemUp ees8 bes, d2 d r4 \stemDown g8 g8 \stemUp f bes2 bes,8 d d c f2 f
+\break
+r2 r4 bes,4 ees ees ees2 bes,2
 
 
     }
@@ -54,7 +58,9 @@ bes1 \stemUp ees2 f2. bes,4 \stemUp c2 f1 f2 c'1 f2 \stemDown g2. \stemUp c4 d2
     _ _ _ _ _ Do ra te in a nel-
     la -- te O chiome, er -- ran -- ti_O chio -- me Do -- ra -- te_in a nel la te
     Do -- ra -- te_in -- a -- nel -- la -- te O co -- me bel -- le_o co -- me o co -- me
-
+    bel -- le o co -- me _ E vo -- la -- te,_e scher -- za -- re ij
+    _  _ _ _ _Ben voi Ben voi scher -- zan -- do er -- rate e son 
+    dol -- ci gl'er -- ro -- ri
     }
   }
   \layout {
