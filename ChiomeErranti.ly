@@ -49,7 +49,7 @@ bes1 \stemUp ees2 f2. bes,4 \stemUp c2 f1 f2 c'1 f2 \stemDown g2. \stemUp c4 d2
 \break
 ees2. \stemUp ees8 bes, d2 d r4 \stemDown g8 g8 \stemUp f bes2 bes,8 d d c f2 f
 \break
-r2 r4 bes,4 ees ees ees2 bes,2 d1 g \bar "||"
+r2 r4 bes,4 ees ees ees2 bes,2 d1\breve \stemDown \once \override Stem.length = #7.5 g\longa \bar "||"
 
 
     }
