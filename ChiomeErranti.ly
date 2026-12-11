@@ -4,7 +4,7 @@
   title = "Chiome erranti"
   composer = "Giovan Domenico Montella"
 }
-%#(set-global-staff-size 40)
+#(set-global-staff-size 26)
 \score {
 \new MensuralStaff \with {
     midiInstrument = "bassoon" % Imposta il suono del coro
@@ -19,16 +19,42 @@
   \break
   c2 f2. a1 \stemDown g2 \stemUp d4  \stemDown a2 d'4 c'2 c'4 \stemUp f4 \stemDown bes4. bes8 a4 \stemUp d4 f2 \stemDown bes4
   \break
-  g4
+  g4 d'4. d8 c4 \stemUp f2 \stemDown g \stemUp c \stemDown g2. g8 g g4 \stemUp e4 f2 f \stemDown c'2. c'8 c'
+  \break
+  \omit Staff.TimeSignature
+  d'4 a bes2 bes
+  \once \override MensuralStaff.TimeSignature.stencil = #ly:text-interface::print
+\once \override MensuralStaff.TimeSignature.text = \markup {
+  \vcenter {
+    \musicglyph "timesig.mensural64"
+    \hspace #0.5
+    \fontsize #-6
+    \override #'(baseline-skip . 1.5)
+    \center-column {
+      \number "3"
+      \number "2"
+    }
+  }
+}
+\time 3/2
+\scaleDurations 2/3 {
+bes1 \stemUp ees2 f2. bes,4 \stemUp c2 f1 f2 c'1 f2 \stemDown g2. \stemUp c4 d2
+}
+\bar ""
+\break
+\override MensuralStaff.TimeSignature.style = #'mensural
+\once \override MensuralStaff.TimeSignature.stencil = #ly:time-signature::print
+\time 4/4
+\stemDown g2 g4 g
 
 
-
-%\stemDown g4 c'4. c8 bes4
     }
     \addlyrics {
     _ Chiom'erran -- ti _ O chio -- me ij
     _ _ _ _ _ Do ra te in a nel-
-    la -- te O chiome erranti O chio me Dorate in a nel la te
+    la -- te O chiome, er -- ran -- ti_O chio -- me Do -- ra -- te_in a nel la te
+    Do -- ra -- te_in -- a -- nel -- la -- te O co -- me bel -- le_o co -- me o co -- me
+
     }
   }
   \layout {
