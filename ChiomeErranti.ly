@@ -4,7 +4,7 @@
   title = "Chiome erranti"
   composer = "Giovan Domenico Montella"
 }
-#(set-global-staff-size 26)
+#(set-global-staff-size 40)
 \score {
 \new MensuralStaff \with {
     midiInstrument = "bassoon" % Imposta il suono del coro
@@ -13,14 +13,16 @@
       \clef "petrucci-f3"
   \override Staff.KeySignature.flat-positions = #'((-7 . 6))
   \key f \major
-  g1 f2 f4 g2  c4 bes2 bes, r2 f1 ees2
+  g1 \stemUp f2 c4 \stemDown g2  c'4 bes2 \stemUp bes, r2 f1 ees2
+  \break
+    bes,4  f2 bes4 a2 a4 d4 g4. g8 \stemUp f4 bes,4
+  \break
 
-      
     }
     \addlyrics {
-    Chio -- m'er -- ran -- ti _ O chio -- me ij
-    Do ra te_in na nel-
-    la -- te
+    _ Chiom'erran -- ti _ O chio -- me ij
+    _ _ _ _ _ Do ra te in a nel-
+    la -- te O chiome erranti O chio me Dorate in a nel la te
     }
   }
   \layout {
