@@ -49,7 +49,7 @@ bes1 \stemUp ees2 f2. bes,4 \stemUp c2 f1 f2 c'1 f2 \stemDown g2. \stemUp c4 d2
 \break
 ees2. \stemUp ees8 bes, d2 d r4 \stemDown g8 g8 \stemUp f bes2 bes,8 d d c f2 f
 \break
-r2 r4 bes,4 ees ees ees2 bes,2
+r2 r4 bes,4 ees ees ees2 bes,2 d1 g \bar "||"
 
 
     }
@@ -60,7 +60,8 @@ r2 r4 bes,4 ees ees ees2 bes,2
     Do -- ra -- te_in -- a -- nel -- la -- te O co -- me bel -- le_o co -- me o co -- me
     bel -- le o co -- me _ E vo -- la -- te,_e scher -- za -- re ij
     _  _ _ _ _Ben voi Ben voi scher -- zan -- do er -- rate e son 
-    dol -- ci gl'er -- ro -- ri
+    dol -- ci gl'er -- ro -- ri Ma non er -- ra -- re ij
+    _ _ _ _ in -- al -- lac -- cian -- do_i co -- ri.
     }
   }
   \layout {
