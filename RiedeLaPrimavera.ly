@@ -19,7 +19,7 @@
   \break
   c2 r4 \stemDown c' bes2 r4 \stemUp f2 \stemDown g8 \stemUp ees d2 d8 d f e d4 e f1. bes2
   \break
-  f4 f8 f c4 c d1 g2 r2
+  f4 f8 f c4 c d1 g2 r2 ees1 bes4. bes8
 
     }
     \addlyrics {
