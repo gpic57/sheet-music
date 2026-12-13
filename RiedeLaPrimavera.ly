@@ -15,7 +15,7 @@
   \key f \major 
   bes2. bes8 bes bes4 ees4 g2 g c'2. c'8 c'
   \break
-  c4 f a2 a a4 a8 a g4 \stemUp e g1
+  c'4 \stemUp f \stemDown a2 a r\breve r2  a4 a8 a g4 \stemUp e g1
   \break
   c2 r4 \stemDown c' bes2 r4 \stemUp f2 \stemDown g8 \stemUp ees d2 d8 d f e d4 e f1. bes2
   \break
