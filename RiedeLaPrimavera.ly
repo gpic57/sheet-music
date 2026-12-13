@@ -34,7 +34,7 @@
     ser -- bi l'an -- ti -- co ver -- no Deh s'hai pur cin -- to il cor ij
     _ _ _ _ di ghiaccio e -- ter -- no Per -- ché Nin -- fa cru -- del quan -- to gen-
     ti -- le Por -- ti ne gl'oc -- ch'il sol Por -- ti ne -- gli_occhi il sol nel vol -- to_a-
-    pri -- le Por -- ti ne -- gli occh'il sol nel vol -- to_a -- pri -- le
+    pri -- le Por -- ti ne -- gli occh'il sol nel vol -- to_a -- pri -- le.
 
     }
   }
