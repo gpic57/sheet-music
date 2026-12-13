@@ -23,7 +23,9 @@
   \break
   d4 a4. a8 a4 bes a2 a r4 a \stemUp f4 f4. f8 f4 e \stemDown a4. a8 g4
   \break
-  \stemUp c2 c
+  \stemUp c2 c f4 f8 f8 f4 \stemDown g f2 \stemUp d4 d8 d8 d4 \stemDown g4 \stemUp f \stemDown a4 a \stemUp f4
+  \break
+  g2 c2. \stemDown g g8 g8 g4 c'4 bes2 r4 \stemUp ees ees c4 d1. \stemDown g\breve \bar "||"
     }
     \addlyrics {
     ie -- de la pri -- ma -- ve -- ra Tor -- na la 
@@ -31,7 +33,8 @@
     la Ma tu Clo -- ri più bel -- la nel -- la sta -- gion no -- vel -- la
     ser -- bi l'an -- ti -- co ver -- no Deh s'hai pur cin -- to il cor ij
     _ _ _ _ di ghiaccio e -- ter -- no Per -- ché Nin -- fa cru -- del quan -- to gen-
-    ti -- le
+    ti -- le Por -- ti ne gl'oc -- ch'il sol Por -- ti ne -- gli_occhi il sol nel vol -- to_a-
+    pri -- le Por -- ti ne -- gli occh'il sol nel vol -- to_a -- pri -- le
 
     }
   }
