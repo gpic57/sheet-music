@@ -25,7 +25,7 @@
   \break
   \stemUp c2 c f4 f8 f8 f4 \stemDown g f2 \stemUp d4 d8 d8 d4 \stemDown g4 \stemUp f \stemDown a4 a \stemUp f4
   \break
-  g2 c2. \stemDown g g8 g8 g4 c'4 bes2 r4 \stemUp ees ees c4 d1. \stemDown g\breve \bar "||"
+  g2 c2. \stemDown g g8 g8 g4 c'4 bes2 r4 \stemUp ees ees c4 d1. \stemDown g\longa \bar "||"
     }
     \addlyrics {
     ie -- de la pri -- ma -- ve -- ra Tor -- na la 
