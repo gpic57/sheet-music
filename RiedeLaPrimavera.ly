@@ -21,15 +21,17 @@
   \break
   f4 f8 f c4 c d1 g2 r2 ees1 bes4. bes8 bes4 c'4 g2. \stemUp f2 \stemDown c'4. c'8 c'4
   \break
-  d4
-
+  d4 a4. a8 a4 bes a2 a r4 a \stemUp f4 f4. f8 f4 e \stemDown a4. a8 g4
+  \break
+  \stemUp c2 c
     }
     \addlyrics {
     ie -- de la pri -- ma -- ve -- ra Tor -- na la 
     bel -- la Clo -- ri O -- di la ron -- di -- nel-
     la Ma tu Clo -- ri più bel -- la nel -- la sta -- gion no -- vel -- la
-    ser -- bi l'an -- ti -- co vdr -- no Deh s'hai pur cin -- to il cor ij
-    
+    ser -- bi l'an -- ti -- co ver -- no Deh s'hai pur cin -- to il cor ij
+    _ _ _ _ di ghiaccio e -- ter -- no Per -- ché Nin -- fa cru -- del quan -- to gen-
+    ti -- le
 
     }
   }
