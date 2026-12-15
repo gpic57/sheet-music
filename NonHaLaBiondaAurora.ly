@@ -28,17 +28,17 @@
   \break
   r4 \stemDown g g g a2 bes4 bes8 a8 g4 bes4 \stemUp f2 \stemDown bes r4 \stemUp f4 f f \stemDown g2
   \break
-  
+  a4 a8 g \stemUp f4 \stemDown a4 g2 \stemUp c2 r2 r1 r4 f8 e8 d4 f c\breve \stemDown f\longa \bar "||"
 
     }
     \addlyrics {
-    on à la bion -- d'au -- ro -- ra la
-    bion -- d'au -- ro -- ra _ Al'_hor che_'l ciel fa chia-
-    ro ij _ _ _ _ _ _ Del -- le ro -- se or -- na -- men -- to più
-    ca -- ro Di ro -- se_il crin s'in -- fio -- ra Di ro -- se_il sen s'ho -- no -- ra
-    Di ro -- se_il sen s'ho -- no -- ra _ An--zi_in -- vi -- dia ne pren -- de
-    e ver -- go -- gno -- sa di ros -- sor s'ac -- cen -- de e ver -- go -- gno-
-    sa
+    on à la bion d'au ro  ra la
+    bion d'au ro  ra _ Al'_hor che_'l ciel fa chia-
+    ro ij _ _ _ _ _ _ Del le ro se or na men to più
+    ca -- ro Di ro se_il crin s'in fio ra Di ro se_il sen s'ho no ra
+    Di ro se_il sen s'ho no ra  An zi_in vi dia ne pren de
+    e ver go gno sa di ros sor s'ac cende e ver go gno-
+    sa di ros sor s'ac cen de Di ros sor s'ac cen de.
     }
   }
   \layout {
