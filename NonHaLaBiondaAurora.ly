@@ -27,7 +27,7 @@
     \addlyrics {
     on à la bion -- d'au -- ro -- ra la
     bion -- d'au -- ro -- ra _ Al'_hor che_'l ciel fa chia-
-    ro lj _ _ _ _ _ _ Del -- le ro -- se or -- na -- men -- to più
+    ro ij _ _ _ _ _ _ Del -- le ro -- se or -- na -- men -- to più
 
     }
   }
