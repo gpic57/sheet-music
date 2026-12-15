@@ -20,7 +20,7 @@
   \override Staff.Accidental.style = #'mensural
   bis g2
   \break
-  g4 g c'4. c8 bis4 c a2 a r4 c'8 a8 bes4 bes8 \stemDown fis8 g4 g4. g4 ees6
+  g4 g c'4. c8 bis4 c a2 a r4 c'8 a8 bes4 bes8 \stemDown fis8 g4 g4. g4 ees8
   \break
 
     }
