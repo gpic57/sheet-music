@@ -8,7 +8,7 @@
 
 \score {
 \new MensuralStaff \with {
-    midiInstrument = "bassoon" % Imposta il suono del coro
+    midiInstrument = "voice oohs" % Imposta il suono del coro
   } {
     \new MensuralVoice {
       \clef "petrucci-f3"
@@ -37,7 +37,7 @@
     ro ij _ _ _ _ _ _ Del le ro se or na men to più
     ca -- ro Di ro se_il crin s'in fio ra Di ro se_il sen s'ho no ra
     Di ro se_il sen s'ho no ra  An zi_in vi dia ne pren de
-    e ver go gno sa di ros sor s'ac cende e ver go gno-
+    e ver go gno sa di ros sor s'ac cende _ e ver go gno-
     sa di ros sor s'ac cen de Di ros sor s'ac cen de.
     }
   }
