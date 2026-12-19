@@ -28,7 +28,9 @@
   \break
   a2 r2 a4 d' g2 d'4 c' d'2 d' r1 \stemUp d4 g,4 ees4 d8 c g4
   \break
-  \stemDown g4. g8 a4 b2 \stemUp f2 r2 \stemDown c'4 c4
+  \stemDown g4. g8 a4 b2 \stemUp f2 r2 \stemDown c'4 c4 \stem g4 \stemUp g4 f8 ees \stemDown b2 r4 \stemUp b,4. b,8 c4 d2
+  \break
+  \stemDown g2 \stemUp d4. a,4 f4 ees8 d \stemDown f2 r4 \stemUp a,2 a,4 bisis,2 a,\breve f\longa \bar "||"
     }
     \addlyrics {
     Que sto ch'or si lam peg-
@@ -37,8 +39,8 @@
     uo spir to gen ti le ij _ _ _ _ _ _ _ Conuien
     ij che can gi sti le E que gli oc chi ho mi ci-
     di ij _ _ _ _ _ _ Sien se pol chri d'A mor
-    co me son ni di Fien se òpol chri d'A mor co me son ni.
-    di Fien se  pol chri d'A mor co me son ni.
+    co me son ni di Fien se pol chri d'A mor _ co me son ni-
+    di Fien se  pol chri d'A mor co me son ni di.
 
     }
   }
