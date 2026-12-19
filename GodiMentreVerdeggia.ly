@@ -6,7 +6,7 @@
 #(set-global-staff-size 26)
 \score {
 \new MensuralStaff \with {
-    midiInstrument = "voice oohs" % Imposta il suono del coro
+    midiInstrument = "bassoon" % Imposta il suono del coro
     % Aumenta leggermente il margine sinistro del rigo per fare spazio a "Odi"
     \override Clef.X-extent = #'(-4 . 3)
   } {
@@ -53,6 +53,6 @@
     }
   }
   \midi {
-    \tempo 2 = 60
+    \tempo 2 = 80
   }
 }
