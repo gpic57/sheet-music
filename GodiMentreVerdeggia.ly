@@ -21,7 +21,8 @@
   
     }
     \addlyrics {
-    Que sto ch'or si lam peg gia
+    Que sto ch'or si lam peg-
+     gia
     }
   }
   \layout {
