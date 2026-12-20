@@ -22,7 +22,7 @@
   \break
   \stemDown c4 a b g c'2 bisis r4 \stemUp d2 d4 e2 f4 g a2 a r4 a
   \break
-  \stemDown a4 a4. a8 a4 \stemUp d2 \stemDown g r4 c' c' c'4. c'8 c4' \stemUp d2 \stemDown g r4 g \stemUp d2
+  \stemDown a4 a4. a8 a4 \stemUp d2 \stemDown g r4 c' c' c'4. c'8 c'4 \stemUp d2 \stemDown g r4 g \stemUp d2
   \break
   r4 \stemDown c'4 g2 \stemUp c cisis1 \stemDown cisis'2 g\longa g1 b,1 r2 \stemUp e4 \stemDown a4 \stemUp d2 \stemDown g4 g a2 
   \break
