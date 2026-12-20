@@ -33,7 +33,7 @@
     for mo col pen sie ro Poi che mi man ca il vero ti for mo
     col pen sie ro E ti par_lo, e t'ho no ro E ti par lo,e t'ho-
     no ro E mi ran do l'i ma gi ne non mo ro E mi-
-    
+    ran do l'i ma gi ne non mo ro non mo ro non mo ro.    
 
     }
   }
