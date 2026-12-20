@@ -24,7 +24,7 @@
   \break
   f1 e2 r4 \stemDown b2 b4 b2 b4 a4 g4. g8 g2 r4 \stemUp cisis4 d2 \stemDown g2 r4 a2 a4
   \break
-
+  a2 a4 e4 \stemUp f4. f8 f2 r4 b,4 c2 f2 r4 a4 gisis2 a r1 r2 \stemUp fisis2 g1 c\longa \bar "||"
   } 
     \addlyrics {
     Vi ta mia di te pri uo Sai tu
