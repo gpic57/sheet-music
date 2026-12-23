@@ -20,6 +20,9 @@
   g4 \stemUp e4 d2 d r4 d2 d8 d8 d4 e f2 f \stemDown bes4 b b2 \stemUp ees4 \stemDown aes4 g2 \stemUp c2
   \break
   \stemDown c'4 c' c'2 \stemUp f4 \stemDown bes4 a2 \stemUp d2 r4 \stemDown bes2 a4 g a8 b c'2 c'2 \stemUp f4 f
+  \break
+  f2 d4 f4 e2 e r2 a2\stemDown g2 \stemUp e4 d4. d8 g,4 d2 d r4 c2 c8 c
+  \break
 
     }
     \addlyrics {
@@ -27,6 +30,7 @@
     so Ma in_pegno il cor ti las so Ma se nel
     cor scol pi ta ij _ _ _ _ _ _ Sei tu dol ce Mia vi ta
     ij _ _ _ _ _ _ co me sen za_il cor mi o Vi uer
+    dun que pos s'i o Deh ij tu don na po tes si Me co ve
     
     }
   }
