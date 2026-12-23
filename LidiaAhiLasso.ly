@@ -1,0 +1,41 @@
+\version "2.26.0"
+
+\header {
+  title = "Ahi lasso"
+  composer = "Giovan Domenico Montella"
+}
+#(set-global-staff-size 26)
+\score {
+\new MensuralStaff \with {
+    midiInstrument = "bassoon" % Imposta il suono del coro
+  } {
+    \new MensuralVoice {
+      \clef "petrucci-f3"
+  \key c \major
+  \time 4/4
+  c'2 c' r4 \stemUp e4 \stemDown g2.\stemUp f4 \stemDown a2 a r4 \stemUp c4 g4
+  \break
+  e2 r1 \stemDown a4 bes4. g8 a c' bes2 a r4 g2 g8 g
+  \break
+  g4 \stemUp e4 d2 d r4 d2 d8 d8 d4 e f2 f \stemDown bes4 b b2 \stemUp ees4 \stemDown aes4 g2 \stemUp c2
+  \break
+
+    }
+    \addlyrics {
+    I dia ti las so_ahi las so ahi las
+    so Ma in_pegno il cor ti las so Ma se nel
+    cor scol pi ta ij _ _ _ _ _ _ Sei tu dol ce Mia vi ta
+    }
+  }
+  \layout {
+    \context {
+      \MensuralStaff
+      \consists Custos_engraver
+      % Mantiene lo stile standard su tutti i cambi rigo precedenti
+      \override Custos.style = #'mensural
+    }
+  }
+  \midi {
+    \tempo 2 = 60
+  }
+}
