@@ -1,7 +1,7 @@
 \version "2.26.0"
 
 \header {
-  title = "Lidia, ahi lasso"
+  title = "Lidia ti lasso ahi lasso"
   composer = "Giovan Domenico Montella"
 }
 #(set-global-staff-size 26)
