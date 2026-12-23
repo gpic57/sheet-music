@@ -23,7 +23,9 @@
   \break
   f2 d4 f4 e2 e r2 a2\stemDown g2 \stemUp e4 d4. d8 g,4 d2 d r4 c2 c8 c
   \break
-  c4
+  c4 \stemDown g4 a \stemUp d4. d8 cisis4 e2 a,2 r2 r1 r4 e2 e8 \stemDown a8 \stemUp d2 d r4 \stemDown a4
+  \break
+  g4 \stemUp f4 e2 \stemDown a2 \stemUp d e r4 e4 f g a2 d2 g\breve c\longa \bar "||"
     }
     \addlyrics {
     I dia ti las so_ahi las so ahi las
@@ -31,8 +33,8 @@
     cor scol pi ta ij _ _ _ _ _ _ Sei tu dol ce Mia vi ta
     ij _ _ _ _ _ _ co me sen za_il cor mi o Vi uer
     dun que pos s'i o Deh ij tu don na po tes si Me co ve
-    nir ne ò ch'io te co mi stes si _ me co'l mio core è
-
+    nir ne_ò ch'io te co mi stes si me co'l mio core _ è
+    tè mio core hau re i è tè mio co re haure i.
     }
   }
   \layout {
