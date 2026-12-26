@@ -22,6 +22,8 @@
   \break
   r\breve d'1 r2 f4 f2 f e2 f1 e1 r\breve a1 r2 \stemDown c'4 c' c'2 b2 c'1
   \break
+  g2. \stemUp e4 g4. g8 g4 \stemUp b,4 d2 r4 d4 f4. f8 f4 a,4 c2 r4 c d f
+  \break
 
     }
     \addlyrics {
@@ -30,7 +32,8 @@
     rà più vi ta ij _ _ _ _ _ _ Se co lei
     per cui vi ui hog gi_è par ti ta ij _ _ _ _
     Ahi son ben fol l'e cie co Ahi Son ben fol l'e cie-
-    co
+    co Con l'al m'a ra gio nar Con l'al m'a ra gio nar Che non è
+    
     }
   }
   \layout {
