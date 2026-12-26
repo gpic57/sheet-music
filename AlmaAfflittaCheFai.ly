@@ -24,7 +24,7 @@
   \break
   g2. \stemUp e4 g4. g8 g4 \stemUp b,4 d2 r4 d4 f4. f8 f4 a,4 c2 r4 c d f
   \break
-
+  d2 e r2 f \stemDown c4 bes4 g2 a2r \bar "||"
     }
     \addlyrics {
     L ma_af flit ta che fa i
@@ -33,7 +33,7 @@
     per cui vi ui hog gi_è par ti ta ij _ _ _ _
     Ahi son ben fol l'e cie co Ahi Son ben fol l'e cie-
     co Con l'al m'a ra gio nar Con l'al m'a ra gio nar Che non è
-    
+    me co ij
     }
   }
   \layout {
