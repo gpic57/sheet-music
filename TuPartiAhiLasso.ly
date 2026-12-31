@@ -4,7 +4,7 @@
   title = "Tu parti ahi lasso"
   composer = "Giovan Domenico Montella"
 }
-#(set-global-staff-size 36)
+#(set-global-staff-size 26)
 \score {
 \new MensuralStaff \with {
 \override NoteHead.style = #'petrucci
@@ -28,7 +28,14 @@
     }
     }
     \addlyrics {
-    Tu par ti_ahi las so ij
+    Tu par ti_ahi las so ij _ _ _ _
+    e'l co re mi par te_il tuo par ti-
+    re ij _ _ _ _ _ _ _ _ _ E frà'l du-
+    bio_e'l mar ti re Men tre ch'io tremo,e pian _ _ go Mu to a-
+    man te ri man go Ma se tre man do ag ghiac cio-
+    mi fe ra men te tac cio. Par l'il si len tio
+    e fan no of fi cio_in tan to Gli oc chi di boc ca, e di pa ro-
+    le_il pian to Gl'oc chi di boc ca_e di pa ro le_il pian to.
     }
   }
   \layout {
