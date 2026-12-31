@@ -24,6 +24,13 @@
   \break
   \stemUp fisis4 \stemDown a4 g1 d1 r1 c'2 b a g2. \stemUp f2 e d e e b4 b
   \break
+  b2 b r4 b4 d2 \stemDown g2 r2 c2 r4 \stemUp f,8 f f2. f4 a2 a
+  \break
+  fisis2. f8 b,4 e cisis4 d2 d r2 r1 r4 e2 b8 b c2 b2
+  \break
+  e4 e \stemDown a4 \stemUp d,4 g4 c,2 c r4 \stemDown c'4. a8 c4 \stemUp f,2 g1 r4 \stemDown g4 \stemUp f4 e d2
+  \break
+  e2 f1 e1 r1 r4 \stemDown g4. \stemUp fisis8 \stemDown g4 \stemUp c,4 \stemDown c' bes4 a g2 a bes1 a\longa \bar "||"
   }
     }
     }
@@ -32,9 +39,9 @@
     e'l co re mi par te_il tuo par ti-
     re ij _ _ _ _ _ _ _ _ _ E frà'l du-
     bio_e'l mar ti re Men tre ch'io tremo,e pian _ _ go Mu to a-
-    man te ri man go Ma se tre man do ag ghiac cio-
+    man te ri man go Ma se tre man do_ag ghiac cio-
     mi fe ra men te tac cio. Par l'il si len tio
-    e fan no of fi cio_in tan to Gli oc chi di boc ca, e di pa ro-
+    e fan no_of fi cio_in tan to_Gli oc chi di boc ca, e di pa ro-
     le_il pian to Gl'oc chi di boc ca_e di pa ro le_il pian to.
     }
   }
